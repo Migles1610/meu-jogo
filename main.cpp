@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-	cout << "Embarcação" << endl;
+	cout << "A Batalha dos Mais Fortes" << endl;
 
 return 0;
 }
