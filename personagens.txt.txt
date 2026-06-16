@@ -1,0 +1,11 @@
+personagens.txt
+
+Herói
+nome: Jacob
+vida: 100
+ataque: 45
+
+Vilão
+nome: Mr.M
+vida: 150
+ataque: 30
